@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>WP-Lister Pricing — Free and Pro</title>
+  <meta name="description" content="WP-Lister pricing: free tier limited by order volume, Pro tier for unlimited orders and priority features. Login via customer portal.">
+  <meta name="theme-color" content="#090c14">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('wplister-theme');
+        if (t === 'light') document.documentElement.classList.add('light');
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">WL</span>
+        <span>WP-Lister</span>
+      </a>
+      <nav aria-label="Primary">
+        <ul class="nav-links">
+          <li><a href="index.html">Overview</a></li>
+          <li><a href="pricing.html" aria-current="page">Pricing</a></li>
+          <li><a href="docs.html">Docs</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <button class="theme-toggle" type="button" data-theme-toggle aria-label="Toggle day and night mode">
+          <span class="icon-moon" aria-hidden="true">☾</span>
+          <span class="icon-sun" aria-hidden="true">☀</span>
+        </button>
+        <a class="btn btn-primary" href="index.html#portal">Login / Customer portal</a>
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="mobile-nav">☰</button>
+      </div>
+    </div>
+    <div class="container mobile-nav" id="mobile-nav" hidden>
+      <a href="index.html">Overview</a>
+      <a href="pricing.html">Pricing</a>
+      <a href="docs.html">Docs</a>
+      <a href="contact.html">Contact</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <div class="eyebrow">Pricing</div>
+        <h1>Start free. Move to Pro when volume demands it.</h1>
+        <p>No checkout on this marketing site. Compare tiers here, then manage licenses in the customer portal.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container pricing-grid">
+        <article class="card pricing-card">
+          <h3>Free</h3>
+          <p class="price">$0 <span>/ to start</span></p>
+          <p>For shops validating marketplace listing with real WooCommerce data. Limited by order count and volume.</p>
+          <ul class="feature-list">
+            <li>Core listing and sync capabilities</li>
+            <li>Volume limits on orders processed</li>
+            <li>Community-minded documentation path</li>
+            <li>Upgrade when your shop outgrows the cap</li>
+          </ul>
+          <a class="btn btn-secondary mt-1" href="index.html#portal">Login / Customer portal</a>
+        </article>
+
+        <article class="card pricing-card featured">
+          <h3>Pro</h3>
+          <p class="price">Pro <span>/ high-volume</span></p>
+          <p>For established sellers who need headroom, priority features, and fewer ceilings while catalogues and order flow grow.</p>
+          <ul class="feature-list">
+            <li>Unlimited orders relative to free tier caps</li>
+            <li>Priority product features for active sellers</li>
+            <li>Best fit alongside TriLister AI credits at scale</li>
+            <li>Portal-based license and account management</li>
+          </ul>
+          <a class="btn btn-primary mt-1" href="index.html#portal">Login / Customer portal</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container panel">
+        <h2>How billing works here</h2>
+        <p>This page explains the model — free for limited volume, Pro when you need unlimited orders and priority capabilities. Purchases and renewals happen in the customer portal, not via a cart on wplister.com.</p>
+        <a class="btn btn-secondary" href="contact.html">Questions about your plan</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="footer-brand">WP-Lister</div>
+        <p>A WP Lab product for WooCommerce marketplace listing.</p>
+      </div>
+      <div class="footer-links">
+        <strong>Product</strong>
+        <a href="index.html">Overview</a>
+        <a href="pricing.html">Pricing</a>
+        <a href="docs.html">Docs</a>
+      </div>
+      <div class="footer-links">
+        <strong>Help</strong>
+        <a href="contact.html">Contact</a>
+        <a href="index.html#portal">Customer portal</a>
+      </div>
+      <div class="footer-links">
+        <strong>Family</strong>
+        <a href="https://wplab.com">WP Lab</a>
+        <a href="https://trilister.com">TriLister</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© 2026 WP Lab. WP-Lister.</span>
+      <span>wplister.com</span>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var root = document.documentElement;
+      var toggle = document.querySelector('[data-theme-toggle]');
+      var menuBtn = document.querySelector('[data-menu-toggle]');
+      var mobileNav = document.getElementById('mobile-nav');
+      if (toggle) {
+        toggle.addEventListener('click', function () {
+          root.classList.toggle('light');
+          try {
+            localStorage.setItem('wplister-theme', root.classList.contains('light') ? 'light' : 'dark');
+          } catch (e) {}
+        });
+      }
+      if (menuBtn && mobileNav) {
+        menuBtn.addEventListener('click', function () {
+          var open = mobileNav.classList.toggle('open');
+          mobileNav.hidden = !open;
+          menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+        });
+      }
+    })();
+  </script>
+</body>
+</html>

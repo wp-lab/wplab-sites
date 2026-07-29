@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact WP-Lister Support</title>
+  <meta name="description" content="Contact WP-Lister support and account help. Portal login for licenses; message us for technical routing.">
+  <meta name="theme-color" content="#090c14">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('wplister-theme');
+        if (t === 'light') document.documentElement.classList.add('light');
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">WL</span>
+        <span>WP-Lister</span>
+      </a>
+      <nav aria-label="Primary">
+        <ul class="nav-links">
+          <li><a href="index.html">Overview</a></li>
+          <li><a href="pricing.html">Pricing</a></li>
+          <li><a href="docs.html">Docs</a></li>
+          <li><a href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <button class="theme-toggle" type="button" data-theme-toggle aria-label="Toggle day and night mode">
+          <span class="icon-moon" aria-hidden="true">☾</span>
+          <span class="icon-sun" aria-hidden="true">☀</span>
+        </button>
+        <a class="btn btn-primary" href="index.html#portal">Customer portal</a>
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="mobile-nav">☰</button>
+      </div>
+    </div>
+    <div class="container mobile-nav" id="mobile-nav" hidden>
+      <a href="index.html">Overview</a>
+      <a href="pricing.html">Pricing</a>
+      <a href="docs.html">Docs</a>
+      <a href="contact.html">Contact</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <div class="eyebrow">Contact</div>
+        <h1>Support that starts with the right details.</h1>
+        <p>Include your store URL, license email, WP-Lister version, and whether the issue is eBay, Amazon, or account access.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container split">
+        <form class="card form" action="#" method="post" onsubmit="event.preventDefault(); this.querySelector('[data-form-status]').hidden=false;">
+          <label>
+            Name
+            <input type="text" name="name" required placeholder="Jordan Seller">
+          </label>
+          <label>
+            Email
+            <input type="email" name="email" required placeholder="you@store.com">
+          </label>
+          <label>
+            Channel
+            <select name="channel" required>
+              <option value="">Select one</option>
+              <option>eBay</option>
+              <option>Amazon</option>
+              <option>Account / portal</option>
+              <option>Billing</option>
+              <option>Other</option>
+            </select>
+          </label>
+          <label>
+            Message
+            <textarea name="message" required placeholder="What broke, what you expected, and any error text you can paste."></textarea>
+          </label>
+          <button class="btn btn-primary" type="submit">Send to support</button>
+          <p class="form-note">Static demo form — connect to your helpdesk before production.</p>
+          <p class="form-note" data-form-status hidden style="color:var(--accent)">Message captured locally in this demo.</p>
+        </form>
+
+        <div class="stack">
+          <article class="card">
+            <h3>Customer portal</h3>
+            <p>Licenses, renewals, and account access are handled in the portal — not through a checkout cart on this site.</p>
+            <a class="btn btn-secondary mt-1" href="index.html#portal">Login / Customer portal</a>
+          </article>
+          <article class="card">
+            <h3>Related products</h3>
+            <ul class="feature-list">
+              <li><a href="https://trilister.com">TriLister</a> — AI credits, debugger, rollback</li>
+              <li><a href="https://trylister.com">TryLister</a> — free trial funnel</li>
+              <li><a href="https://wplab.com">WP Lab</a> — company site</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="footer-brand">WP-Lister</div>
+        <p>Support and account routing for marketplace listing plugins.</p>
+      </div>
+      <div class="footer-links">
+        <strong>Product</strong>
+        <a href="index.html">Overview</a>
+        <a href="pricing.html">Pricing</a>
+        <a href="docs.html">Docs</a>
+      </div>
+      <div class="footer-links">
+        <strong>Help</strong>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="footer-links">
+        <strong>Family</strong>
+        <a href="https://wplab.com">WP Lab</a>
+        <a href="https://trilister.com">TriLister</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© 2026 WP Lab. WP-Lister.</span>
+      <span>wplister.com</span>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var root = document.documentElement;
+      var toggle = document.querySelector('[data-theme-toggle]');
+      var menuBtn = document.querySelector('[data-menu-toggle]');
+      var mobileNav = document.getElementById('mobile-nav');
+      if (toggle) {
+        toggle.addEventListener('click', function () {
+          root.classList.toggle('light');
+          try {
+            localStorage.setItem('wplister-theme', root.classList.contains('light') ? 'light' : 'dark');
+          } catch (e) {}
+        });
+      }
+      if (menuBtn && mobileNav) {
+        menuBtn.addEventListener('click', function () {
+          var open = mobileNav.classList.toggle('open');
+          mobileNav.hidden = !open;
+          menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+        });
+      }
+    })();
+  </script>
+</body>
+</html>

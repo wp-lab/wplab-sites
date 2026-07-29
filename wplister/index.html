@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>WP-Lister — WooCommerce to eBay &amp; Amazon</title>
+  <meta name="description" content="WP-Lister syncs WooCommerce products to eBay and Amazon. Open WordPress code, proven listing workflows, built-in AI in major versions.">
+  <meta name="theme-color" content="#090c14">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('wplister-theme');
+        if (t === 'light') document.documentElement.classList.add('light');
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">WL</span>
+        <span>WP-Lister</span>
+      </a>
+      <nav aria-label="Primary">
+        <ul class="nav-links">
+          <li><a href="index.html" aria-current="page">Overview</a></li>
+          <li><a href="pricing.html">Pricing</a></li>
+          <li><a href="docs.html">Docs</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <button class="theme-toggle" type="button" data-theme-toggle aria-label="Toggle day and night mode">
+          <span class="icon-moon" aria-hidden="true">☾</span>
+          <span class="icon-sun" aria-hidden="true">☀</span>
+        </button>
+        <a class="btn btn-primary" href="#portal">Login / Customer portal</a>
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="mobile-nav">☰</button>
+      </div>
+    </div>
+    <div class="container mobile-nav" id="mobile-nav" hidden>
+      <a href="index.html">Overview</a>
+      <a href="pricing.html">Pricing</a>
+      <a href="docs.html">Docs</a>
+      <a href="contact.html">Contact</a>
+      <a href="#portal">Customer portal</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <div class="eyebrow">For existing customers &amp; WooCommerce merchants</div>
+        <h1>List once in WooCommerce. Stay in sync on the marketplaces that matter.</h1>
+        <p class="lead">WP-Lister for eBay and WP-Lister for Amazon connect your catalogue to major marketplaces without giving up ownership of your store. Open code, hooks you can extend, and an AI assistant in the latest major versions.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#portal">Login / Customer portal</a>
+          <a class="btn btn-secondary" href="pricing.html">View pricing</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="section-title">Why WooCommerce + open code still wins</h2>
+          <p>Hosted alternatives simplify until you need a custom rule. With WP-Lister you keep the catalogue, the templates, and the ability to change behaviour when your business does.</p>
+        </div>
+        <div class="grid-3">
+          <article class="card">
+            <div class="card-icon">01</div>
+            <h3>You own your data</h3>
+            <p>Products live in WooCommerce. Marketplaces receive listings and updates — your store remains the system of record.</p>
+          </article>
+          <article class="card">
+            <div class="card-icon">02</div>
+            <h3>Full customisation</h3>
+            <p>Adjust listing profiles, pricing logic, and workflows with WordPress-native extensibility instead of waiting on a closed roadmap.</p>
+          </article>
+          <article class="card">
+            <div class="card-icon">03</div>
+            <h3>AI where it helps</h3>
+            <p>Latest major versions ship with a built-in AI assistant. Pair with TriLister when you want shared tokens, credits, and power tools.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container grid-2">
+        <article class="card">
+          <h3>WP-Lister for eBay</h3>
+          <p>Publish and maintain eBay listings from the catalogue you already manage. Built for merchants who need reliability across inventory changes and catalogue growth.</p>
+          <ul class="feature-list">
+            <li>Listing profiles tuned to eBay realities</li>
+            <li>Sync-friendly workflows for active sellers</li>
+            <li>Extend with hooks when your edge case appears</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h3>WP-Lister for Amazon</h3>
+          <p>Connect WooCommerce products to Amazon with the same open-stack philosophy: your store, your code, marketplace reach without a total platform migration.</p>
+          <ul class="feature-list">
+            <li>Catalogue alignment from WooCommerce</li>
+            <li>Operational focus over dashboard theatre</li>
+            <li>Works alongside the broader WP Lab family</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="portal">
+      <div class="container panel">
+        <h2>No checkout on this site</h2>
+        <p>This is a lean product home for customers who already know WP-Lister. Manage licenses and account access through the customer portal. New to the family? Start with a free trial on TryLister or explore TriLister for the AI credit layer.</p>
+        <div class="hero-actions" style="margin-bottom:0">
+          <a class="btn btn-primary" href="contact.html">Get portal help</a>
+          <a class="btn btn-secondary" href="https://trylister.com">Try free</a>
+          <a class="btn btn-secondary" href="https://trilister.com">TriLister</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="footer-brand">WP-Lister</div>
+        <p>Marketplace listing for WooCommerce merchants who own their stack. A WP Lab product.</p>
+      </div>
+      <div class="footer-links">
+        <strong>Product</strong>
+        <a href="index.html">Overview</a>
+        <a href="pricing.html">Pricing</a>
+        <a href="docs.html">Docs</a>
+      </div>
+      <div class="footer-links">
+        <strong>Help</strong>
+        <a href="contact.html">Contact</a>
+        <a href="#portal">Customer portal</a>
+      </div>
+      <div class="footer-links">
+        <strong>Family</strong>
+        <a href="https://wplab.com">WP Lab</a>
+        <a href="https://trilister.com">TriLister</a>
+        <a href="https://trylister.com">TryLister</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© 2026 WP Lab. WP-Lister.</span>
+      <span>wplister.com</span>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var root = document.documentElement;
+      var toggle = document.querySelector('[data-theme-toggle]');
+      var menuBtn = document.querySelector('[data-menu-toggle]');
+      var mobileNav = document.getElementById('mobile-nav');
+      if (toggle) {
+        toggle.addEventListener('click', function () {
+          root.classList.toggle('light');
+          try {
+            localStorage.setItem('wplister-theme', root.classList.contains('light') ? 'light' : 'dark');
+          } catch (e) {}
+        });
+      }
+      if (menuBtn && mobileNav) {
+        menuBtn.addEventListener('click', function () {
+          var open = mobileNav.classList.toggle('open');
+          mobileNav.hidden = !open;
+          menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+        });
+      }
+    })();
+  </script>
+</body>
+</html>

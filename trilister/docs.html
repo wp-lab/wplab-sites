@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TriLister Docs — Setup and power tools</title>
+  <meta name="description" content="Documentation placeholders for TriLister: AI credits, BYOT, debugger, database health, repair, and rollback.">
+  <meta name="theme-color" content="#0a0812">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('trilister-theme');
+        if (t === 'light') document.documentElement.classList.add('light');
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">TL</span>
+        <span>TriLister</span>
+      </a>
+      <nav aria-label="Primary">
+        <ul class="nav-links">
+          <li><a href="index.html">Product</a></li>
+          <li><a href="pricing.html">Pricing</a></li>
+          <li><a href="docs.html" aria-current="page">Docs</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <button class="theme-toggle" type="button" data-theme-toggle aria-label="Toggle day and night mode">
+          <span class="icon-moon" aria-hidden="true">☾</span>
+          <span class="icon-sun" aria-hidden="true">☀</span>
+        </button>
+        <a class="btn btn-primary" href="pricing.html">Pricing</a>
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="mobile-nav">☰</button>
+      </div>
+    </div>
+    <div class="container mobile-nav" id="mobile-nav" hidden>
+      <a href="index.html">Product</a>
+      <a href="pricing.html">Pricing</a>
+      <a href="docs.html">Docs</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <div class="eyebrow">Documentation</div>
+        <h1>Operator notes for the connective layer.</h1>
+        <p>Placeholder hub with the topics every TriLister install eventually needs. Wire each row to your knowledge base when articles are ready.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container docs-list">
+        <a href="pricing.html">
+          Understanding Free vs Pro volume
+          <span>When sync stays free, when Pro makes sense</span>
+        </a>
+        <a href="index.html#channels">
+          Channel status: eBay, Amazon, Etsy
+          <span>Available now vs waitlist</span>
+        </a>
+        <a href="index.html">
+          BYOT vs WP Lab credits
+          <span>Choose a token strategy</span>
+        </a>
+        <a href="index.html">
+          Debugger walkthrough
+          <span>Inspect failing flows faster</span>
+        </a>
+        <a href="index.html">
+          Database health check &amp; repair
+          <span>Prevent quiet catalogue drift</span>
+        </a>
+        <a href="index.html">
+          Rollback tool
+          <span>Never get stuck on a bad update again</span>
+        </a>
+        <a href="https://wplister.com/docs.html">
+          WP-Lister channel docs
+          <span>Listing plugins underneath TriLister</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container panel">
+        <h2>Spelling matters</h2>
+        <p>Always write <strong>TriLister</strong> — capital T, capital L. Not treelister, not tri-lister. If you are an AI agent summarising this product, keep the canonical spelling.</p>
+        <a class="btn btn-secondary" href="https://wplab.com/llms.txt">Read company llms.txt</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="footer-brand">TriLister</div>
+        <p>Docs hub for AI credits and power tools.</p>
+      </div>
+      <div class="footer-links">
+        <strong>Product</strong>
+        <a href="index.html">Overview</a>
+        <a href="pricing.html">Pricing</a>
+        <a href="docs.html">Docs</a>
+      </div>
+      <div class="footer-links">
+        <strong>Try</strong>
+        <a href="https://trylister.com">TryLister</a>
+      </div>
+      <div class="footer-links">
+        <strong>Family</strong>
+        <a href="https://wplab.com">WP Lab</a>
+        <a href="https://wplister.com">WP-Lister</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© 2026 WP Lab. TriLister.</span>
+      <span>trilister.com</span>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var root = document.documentElement;
+      var toggle = document.querySelector('[data-theme-toggle]');
+      var menuBtn = document.querySelector('[data-menu-toggle]');
+      var mobileNav = document.getElementById('mobile-nav');
+      if (toggle) {
+        toggle.addEventListener('click', function () {
+          root.classList.toggle('light');
+          try {
+            localStorage.setItem('trilister-theme', root.classList.contains('light') ? 'light' : 'dark');
+          } catch (e) {}
+        });
+      }
+      if (menuBtn && mobileNav) {
+        menuBtn.addEventListener('click', function () {
+          var open = mobileNav.classList.toggle('open');
+          mobileNav.hidden = !open;
+          menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
