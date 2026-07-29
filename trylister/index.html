@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script>(function(){var t=localStorage.getItem('trylister-theme');document.documentElement.setAttribute('data-theme', t||'dark');})();</script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Try the new AI-powered WP-Lister, free</title>
+<meta name="description" content="Try the AI-powered WP-Lister free during our beta. Sync WooCommerce to eBay, Amazon and soon Etsy — with an AI assistant built in.">
+<link rel="canonical" href="https://trylister.com/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <nav class="nav">
+    <a href="index.html" class="brand">Try<span class="dot">·</span>Lister</a>
+    <div class="nav-right">
+      <button class="theme-toggle" aria-label="Toggle dark mode">
+        <span class="icon-sun">☀️</span><span class="icon-moon">🌙</span>
+      </button>
+      <a href="#signup" class="btn btn-primary" style="padding:10px 20px;">Try it free</a>
+    </div>
+  </nav>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="container">
+      <p class="eyebrow">Beta · Free trial</p>
+      <h1>Try the new AI-powered WP-Lister, free.</h1>
+      <p class="lede">WP-Lister just got an AI assistant built in — and it now works across eBay, Amazon and (soon) Etsy under one setup. Try it on your own WooCommerce store, free, during the beta.</p>
+      <div class="btn-row" style="justify-content:center;">
+        <a href="#signup" class="btn btn-primary">Start free trial</a>
+        <a href="https://trilister.com" class="btn btn-ghost">See the Pro version →</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-alt">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">What's new</p>
+        <h2>Same WP-Lister. A lot more brain.</h2>
+      </div>
+      <div class="grid grid-3">
+        <div class="card">
+          <span class="tag">AI built in</span>
+          <h3>An assistant that actually helps</h3>
+          <p>Draft listings, catch pricing conflicts, and get sync errors explained in plain language — not raw API responses.</p>
+        </div>
+        <div class="card">
+          <span class="tag">All channels</span>
+          <h3>eBay, Amazon, and Etsy next</h3>
+          <p>One AI setup covers eBay and Amazon today, with Etsy in active development for beta testers to try early.</p>
+        </div>
+        <div class="card">
+          <span class="tag">Free during beta</span>
+          <h3>No credit card required</h3>
+          <p>Connect your WooCommerce store and start syncing — the trial is free, no strings, while we're in beta.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="signup">
+    <div class="container">
+      <div class="callout">
+        <p class="eyebrow" style="margin-bottom:16px;">Get started</p>
+        <h2>Ready to try it on your store?</h2>
+        <p style="max-width:520px; margin:0 auto 24px;">Drop your email below and we'll send setup instructions and your free trial access.</p>
+        <form class="signup-form" onsubmit="return false;">
+          <input type="email" placeholder="you@yourstore.com" aria-label="Email address">
+          <button class="btn btn-primary" type="submit">Get free access</button>
+        </form>
+        <p class="small" style="margin-top:16px;">Already sold? Go straight to <a href="https://trilister.com" style="color:var(--accent); text-decoration:none;">trilister.com</a> for the Pro version.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p class="small">© 2026 WP Lab. TryLister is a beta program from <a href="https://wplab.com">WP Lab</a>. See also <a href="https://wplister.com">WP-Lister</a> and <a href="https://trilister.com">TriLister</a>.</p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var root = document.documentElement;
+  var btn = document.querySelector('.theme-toggle');
+  if(btn){
+    btn.addEventListener('click', function(){
+      var cur = root.getAttribute('data-theme') === 'light' ? 'dark' : 'light';
+      root.setAttribute('data-theme', cur);
+      localStorage.setItem('trylister-theme', cur);
+    });
+  }
+})();
+</script>
+</body>
+</html>

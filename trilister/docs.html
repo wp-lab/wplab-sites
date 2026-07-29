@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script>(function(){var t=localStorage.getItem('trilister-theme');document.documentElement.setAttribute('data-theme', t||'dark');})();</script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Documentation — TriLister</title>
+<meta name="description" content="TriLister documentation index: setup, BYOT vs credits, the toolkit, and the rollback tool.">
+<link rel="canonical" href="https://trilister.com/docs.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <nav class="nav">
+    <a href="index.html" class="brand">Tri<span class="dot">·</span>Lister</a>
+    <button class="nav-toggle" aria-label="Toggle navigation">☰</button>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="pricing.html">Pricing</a></li>
+      <li><a href="docs.html" aria-current="page">Docs</a></li>
+    </ul>
+    <div class="nav-right">
+      <button class="theme-toggle" aria-label="Toggle dark mode">
+        <span class="icon-sun">☀️</span><span class="icon-moon">🌙</span>
+      </button>
+    </div>
+  </nav>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="container">
+      <p class="eyebrow">Documentation</p>
+      <h1>How TriLister fits together.</h1>
+      <p class="lede">Full reference docs are on the way. Here's the outline — and how the toolkit and rollback tool work today.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <ul class="docs-list">
+        <li><a href="#">Setting up TriLister on an existing WP-Lister install</a><span class="status-pill">Coming soon</span></li>
+        <li><a href="#">BYOT vs. buying credits</a><span class="status-pill">Coming soon</span></li>
+        <li><a href="#">Connecting eBay & Amazon channels</a><span class="status-pill">Coming soon</span></li>
+        <li><a href="#">Etsy channel — waitlist &amp; status</a><span class="status-pill">In development</span></li>
+        <li><a href="#">Using the debugger</a><span class="status-pill">Coming soon</span></li>
+        <li><a href="#">Database health check &amp; repair</a><span class="status-pill">Coming soon</span></li>
+        <li><a href="#">Rollback tool: how snapshots work</a><span class="status-pill">Coming soon</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section-alt">
+    <div class="container text-center" style="max-width:640px;">
+      <h2>Rollback, in one sentence.</h2>
+      <p>Before any major update, TriLister snapshots your configuration; if something breaks, you restore it in one click instead of filing a support ticket.</p>
+      <a href="pricing.html" class="btn btn-primary">See pricing</a>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a href="index.html" class="brand">Tri<span class="dot">·</span>Lister</a>
+        <p class="small mt-lg">The AI credit layer for WP-Lister, from <a href="https://wplab.com">WP Lab</a>.</p>
+      </div>
+      <div>
+        <h4>Product</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="pricing.html">Pricing</a></li>
+          <li><a href="docs.html">Docs</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>More from WP Lab</h4>
+        <ul>
+          <li><a href="https://wplister.com">WP-Lister</a></li>
+          <li><a href="https://trylister.com">Free trial</a></li>
+          <li><a href="https://wplab.com">wplab.com</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 WP Lab.</span>
+      <span>TriLister — one AI setup, every channel.</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var root = document.documentElement;
+  var btn = document.querySelector('.theme-toggle');
+  if(btn){
+    btn.addEventListener('click', function(){
+      var cur = root.getAttribute('data-theme') === 'light' ? 'dark' : 'light';
+      root.setAttribute('data-theme', cur);
+      localStorage.setItem('trilister-theme', cur);
+    });
+  }
+  var navToggle = document.querySelector('.nav-toggle');
+  var navLinks = document.querySelector('.nav-links');
+  if(navToggle && navLinks){
+    navToggle.addEventListener('click', function(){ navLinks.classList.toggle('open'); });
+  }
+})();
+</script>
+</body>
+</html>

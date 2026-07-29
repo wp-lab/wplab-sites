@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script>(function(){var t=localStorage.getItem('wplister-theme');document.documentElement.setAttribute('data-theme', t||'dark');})();</script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pricing — WP-Lister</title>
+<meta name="description" content="WP-Lister pricing: a free tier for low-volume stores and a Pro tier with unlimited orders and priority features.">
+<link rel="canonical" href="https://wplister.com/pricing.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <nav class="nav">
+    <a href="index.html" class="brand">WP<span class="dot">-</span>Lister</a>
+    <button class="nav-toggle" aria-label="Toggle navigation">☰</button>
+    <ul class="nav-links">
+      <li><a href="index.html">Overview</a></li>
+      <li><a href="pricing.html" aria-current="page">Pricing</a></li>
+      <li><a href="docs.html">Docs</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="nav-right">
+      <button class="theme-toggle" aria-label="Toggle dark mode">
+        <span class="icon-sun">☀️</span><span class="icon-moon">🌙</span>
+      </button>
+      <a href="contact.html" class="btn btn-ghost" style="padding:9px 18px;">Customer portal</a>
+    </div>
+  </nav>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="container text-center" style="max-width:680px;">
+      <p class="eyebrow">Pricing</p>
+      <h1>Simple pricing, no checkout tricks.</h1>
+      <p class="lede" style="margin:0 auto;">Start free. Upgrade when your order volume outgrows it. No credit card required to try it.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="container pricing-grid">
+      <div class="price-card">
+        <span class="tag">Free</span>
+        <h3>Free tier</h3>
+        <p class="price-amount">$0<span>/month</span></p>
+        <p>For stores just getting started on eBay and Amazon.</p>
+        <ul>
+          <li>Sync up to 50 orders/month</li>
+          <li>eBay + Amazon connections</li>
+          <li>Manual and scheduled sync</li>
+          <li>Community support</li>
+        </ul>
+        <a href="contact.html" class="btn btn-ghost" style="width:100%; justify-content:center;">Open customer portal</a>
+      </div>
+      <div class="price-card featured">
+        <span class="tag">Pro</span>
+        <h3>Pro tier</h3>
+        <p class="price-amount">Custom<span> / based on volume</span></p>
+        <p>For established stores that have outgrown the free tier.</p>
+        <ul>
+          <li>Unlimited order volume</li>
+          <li>Priority sync frequency</li>
+          <li>Early access to new features</li>
+          <li>Priority email support</li>
+        </ul>
+        <a href="contact.html" class="btn btn-primary" style="width:100%; justify-content:center;">Open customer portal</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-alt">
+    <div class="container text-center" style="max-width:700px;">
+      <h2>No checkout here, on purpose.</h2>
+      <p>Plan changes and billing are handled through the customer portal, not a public checkout flow — so pricing always matches what your account actually needs.</p>
+      <a href="contact.html" class="btn btn-primary">Go to customer portal</a>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a href="index.html" class="brand">WP<span class="dot">-</span>Lister</a>
+        <p class="small mt-lg">Marketplace sync for WooCommerce, from <a href="https://wplab.com">WP Lab</a>.</p>
+      </div>
+      <div>
+        <h4>Product</h4>
+        <ul>
+          <li><a href="index.html">Overview</a></li>
+          <li><a href="pricing.html">Pricing</a></li>
+          <li><a href="docs.html">Docs</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>More from WP Lab</h4>
+        <ul>
+          <li><a href="https://trilister.com">TriLister</a></li>
+          <li><a href="https://trylister.com">Free trial</a></li>
+          <li><a href="https://wplab.com">wplab.com</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 WP Lab.</span>
+      <span>WP-Lister — sync everywhere, own everything.</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var root = document.documentElement;
+  var btn = document.querySelector('.theme-toggle');
+  if(btn){
+    btn.addEventListener('click', function(){
+      var cur = root.getAttribute('data-theme') === 'light' ? 'dark' : 'light';
+      root.setAttribute('data-theme', cur);
+      localStorage.setItem('wplister-theme', cur);
+    });
+  }
+  var navToggle = document.querySelector('.nav-toggle');
+  var navLinks = document.querySelector('.nav-links');
+  if(navToggle && navLinks){
+    navToggle.addEventListener('click', function(){ navLinks.classList.toggle('open'); });
+  }
+})();
+</script>
+</body>
+</html>

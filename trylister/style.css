@@ -1,0 +1,168 @@
+/* TryLister — style.css
+   Shares design DNA with wplab.com / wplister.com / trilister.com:
+   Fraunces + Inter + JetBrains Mono, dark-mode-first, pill buttons,
+   eyebrow labels, glass nav, glow cards. This site's accent:
+   magenta-violet (bold, trial-energy). Secondary: amber (echoes wplister). */
+
+:root {
+  --font-head: "Fraunces", Georgia, serif;
+  --font-body: "Inter", -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+
+  --bg: #150e14;
+  --bg-elev: #1e141c;
+  --bg-elev-2: #271a24;
+  --text: #f7eef4;
+  --text-dim: #bc9fb2;
+  --border: rgba(247, 238, 244, 0.1);
+  --accent: #d66bc9;
+  --accent-soft: rgba(214, 107, 201, 0.16);
+  --accent-2: #f0955a;
+  --shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+  --radius: 18px;
+}
+
+[data-theme="light"] {
+  --bg: #fdf3fa;
+  --bg-elev: #ffffff;
+  --bg-elev-2: #f6e3f1;
+  --text: #251b23;
+  --text-dim: #6b5665;
+  --border: rgba(37, 27, 35, 0.1);
+  --accent: #a83fa0;
+  --accent-soft: rgba(168, 63, 160, 0.12);
+  --accent-2: #c15f28;
+  --shadow: 0 20px 60px rgba(37, 27, 35, 0.1);
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-body);
+  line-height: 1.6;
+  transition: background 0.3s ease, color 0.3s ease;
+  background-image:
+    radial-gradient(circle at 80% -10%, var(--accent-soft), transparent 45%),
+    radial-gradient(circle at 10% 30%, rgba(240, 149, 90, 0.08), transparent 40%);
+  background-attachment: fixed;
+}
+
+img { max-width: 100%; display: block; }
+a { color: inherit; }
+
+h1, h2, h3, h4 {
+  font-family: var(--font-head);
+  font-weight: 600;
+  line-height: 1.15;
+  margin: 0 0 0.5em;
+  letter-spacing: -0.01em;
+}
+h1 { font-size: clamp(2.6rem, 6vw, 4.2rem); font-weight: 500; }
+h2 { font-size: clamp(1.8rem, 3.4vw, 2.6rem); }
+h3 { font-size: 1.3rem; }
+p { margin: 0 0 1em; color: var(--text-dim); }
+
+.container { max-width: 1100px; margin: 0 auto; padding: 0 24px; }
+
+.eyebrow {
+  display: inline-block;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 0.9em;
+}
+
+.site-header {
+  position: sticky; top: 0; z-index: 50;
+  backdrop-filter: blur(14px);
+  background: color-mix(in srgb, var(--bg) 78%, transparent);
+  border-bottom: 1px solid var(--border);
+}
+.nav { display: flex; align-items: center; justify-content: space-between; padding: 18px 24px; max-width: 1100px; margin: 0 auto; }
+.brand { font-family: var(--font-head); font-size: 1.3rem; font-weight: 600; text-decoration: none; color: var(--text); display: flex; align-items: center; gap: 8px; }
+.brand .dot { color: var(--accent); }
+.nav-right { display: flex; align-items: center; gap: 16px; }
+
+.theme-toggle {
+  border: 1px solid var(--border); background: var(--bg-elev); color: var(--text);
+  border-radius: 999px; width: 42px; height: 42px;
+  display: flex; align-items: center; justify-content: center;
+  cursor: pointer; font-size: 1.1rem;
+  transition: border-color 0.2s, transform 0.2s;
+}
+.theme-toggle:hover { border-color: var(--accent); transform: translateY(-1px); }
+[data-theme="light"] .icon-moon { display: none; }
+[data-theme="dark"] .icon-sun,
+:root:not([data-theme]) .icon-sun { display: none; }
+
+.btn {
+  display: inline-flex; align-items: center; gap: 8px;
+  padding: 15px 30px; border-radius: 999px; font-weight: 600; font-size: 1rem;
+  text-decoration: none; border: 1px solid transparent; cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+}
+.btn-primary { background: linear-gradient(135deg, var(--accent), #f0a6e6); color: #23081d; }
+.btn-primary:hover { transform: translateY(-2px); box-shadow: 0 12px 34px var(--accent-soft); }
+.btn-ghost { background: transparent; border-color: var(--border); color: var(--text); }
+.btn-ghost:hover { border-color: var(--accent); color: var(--accent); }
+.btn-row { display: flex; gap: 14px; flex-wrap: wrap; }
+
+.hero { padding: 100px 0 72px; text-align: center; }
+.hero .lede { font-size: 1.2rem; max-width: 640px; margin: 0 auto 1.4em; }
+
+section { padding: 64px 0; }
+.section-head { max-width: 640px; margin: 0 auto 44px; text-align: center; }
+.section-alt { background: var(--bg-elev); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+
+.grid { display: grid; gap: 24px; }
+.grid-3 { grid-template-columns: repeat(3, 1fr); }
+
+.card {
+  background: var(--bg-elev); border: 1px solid var(--border); border-radius: var(--radius); padding: 30px;
+  transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+}
+.card:hover { transform: translateY(-4px); border-color: color-mix(in srgb, var(--accent) 50%, var(--border)); box-shadow: var(--shadow); }
+.card .tag {
+  font-family: var(--font-mono); font-size: 0.7rem; letter-spacing: 0.08em; text-transform: uppercase;
+  color: var(--accent); background: var(--accent-soft); padding: 4px 10px; border-radius: 999px; display: inline-block; margin-bottom: 14px;
+}
+
+.signup-form {
+  display: flex; gap: 10px; flex-wrap: wrap; justify-content: center;
+  max-width: 480px; margin: 0 auto;
+}
+.signup-form input {
+  flex: 1; min-width: 220px; padding: 15px 18px; border-radius: 999px;
+  border: 1px solid var(--border); background: var(--bg-elev); color: var(--text);
+  font-family: var(--font-body); font-size: 1rem;
+}
+.signup-form input:focus { outline: none; border-color: var(--accent); }
+
+.callout {
+  border: 1px solid var(--border);
+  background: linear-gradient(135deg, var(--accent-soft), transparent);
+  border-radius: var(--radius); padding: 40px;
+  text-align: center;
+}
+
+.site-footer { border-top: 1px solid var(--border); padding: 40px 0; margin-top: 20px; text-align: center; }
+.site-footer a { color: var(--text-dim); text-decoration: none; }
+.site-footer a:hover { color: var(--accent); }
+.small { font-size: 0.85rem; color: var(--text-dim); }
+code, .mono { font-family: var(--font-mono); }
+
+@media (max-width: 900px) {
+  .grid-3 { grid-template-columns: 1fr; }
+}
+@media (max-width: 720px) {
+  .hero { padding: 64px 0 48px; }
+  .btn-row { justify-content: center; }
+  .signup-form { flex-direction: column; }
+  .signup-form input, .signup-form button { width: 100%; }
+}
