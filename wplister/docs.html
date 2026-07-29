@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>WP-Lister Docs — Guides and references</title>
+  <meta name="description" content="Documentation hub for WP-Lister. Setup guides, channel notes, and links into the wider WP Lab product family.">
+  <meta name="theme-color" content="#090c14">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('wplister-theme');
+        if (t === 'light') document.documentElement.classList.add('light');
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">WL</span>
+        <span>WP-Lister</span>
+      </a>
+      <nav aria-label="Primary">
+        <ul class="nav-links">
+          <li><a href="index.html">Overview</a></li>
+          <li><a href="pricing.html">Pricing</a></li>
+          <li><a href="docs.html" aria-current="page">Docs</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <button class="theme-toggle" type="button" data-theme-toggle aria-label="Toggle day and night mode">
+          <span class="icon-moon" aria-hidden="true">☾</span>
+          <span class="icon-sun" aria-hidden="true">☀</span>
+        </button>
+        <a class="btn btn-primary" href="index.html#portal">Customer portal</a>
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="mobile-nav">☰</button>
+      </div>
+    </div>
+    <div class="container mobile-nav" id="mobile-nav" hidden>
+      <a href="index.html">Overview</a>
+      <a href="pricing.html">Pricing</a>
+      <a href="docs.html">Docs</a>
+      <a href="contact.html">Contact</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <div class="eyebrow">Documentation</div>
+        <h1>Find the guide, then get back to shipping listings.</h1>
+        <p>This page is a lean docs hub — placeholders with clear destinations while full knowledge-base articles live behind your support and portal workflows.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container docs-list">
+        <a href="contact.html">
+          Getting started with WP-Lister
+          <span>Install, connect, first profile</span>
+        </a>
+        <a href="contact.html">
+          eBay channel notes
+          <span>Profiles, policies, common sync issues</span>
+        </a>
+        <a href="contact.html">
+          Amazon channel notes
+          <span>Catalogue alignment and operational checks</span>
+        </a>
+        <a href="https://trilister.com/docs.html">
+          TriLister power tools
+          <span>AI credits, debugger, health, rollback</span>
+        </a>
+        <a href="https://wplab.com/llms.txt">
+          llms.txt for AI assistants
+          <span>Company and product map for agents</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container panel">
+        <h2>Need a human?</h2>
+        <p>If docs do not cover your edge case, contact support with your store URL, WP-Lister version, and the marketplace channel involved.</p>
+        <a class="btn btn-primary" href="contact.html">Contact support</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="footer-brand">WP-Lister</div>
+        <p>Documentation hub for WooCommerce marketplace listing.</p>
+      </div>
+      <div class="footer-links">
+        <strong>Product</strong>
+        <a href="index.html">Overview</a>
+        <a href="pricing.html">Pricing</a>
+        <a href="docs.html">Docs</a>
+      </div>
+      <div class="footer-links">
+        <strong>Help</strong>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="footer-links">
+        <strong>Family</strong>
+        <a href="https://wplab.com">WP Lab</a>
+        <a href="https://trilister.com">TriLister</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© 2026 WP Lab. WP-Lister.</span>
+      <span>wplister.com</span>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var root = document.documentElement;
+      var toggle = document.querySelector('[data-theme-toggle]');
+      var menuBtn = document.querySelector('[data-menu-toggle]');
+      var mobileNav = document.getElementById('mobile-nav');
+      if (toggle) {
+        toggle.addEventListener('click', function () {
+          root.classList.toggle('light');
+          try {
+            localStorage.setItem('wplister-theme', root.classList.contains('light') ? 'light' : 'dark');
+          } catch (e) {}
+        });
+      }
+      if (menuBtn && mobileNav) {
+        menuBtn.addEventListener('click', function () {
+          var open = mobileNav.classList.toggle('open');
+          mobileNav.hidden = !open;
+          menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
