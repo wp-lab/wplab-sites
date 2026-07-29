@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Documentation — WP-Lister</title><meta name="description" content="Find setup, marketplace, troubleshooting and developer resources for WP-Lister.">
+  <link rel="canonical" href="https://wplister.com/docs"><style>html{background:#0f0c16;color-scheme:dark light}html.light{background:#f3eef9}</style><link rel="stylesheet" href="style.css">
+  <script>try{if(localStorage.getItem('wplister-theme')==='light')document.documentElement.classList.add('light')}catch(e){}</script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a><header class="site-header"><div class="wrap nav"><a class="brand" href="index.html"><span class="brand-mark"></span> WP-Lister</a><nav class="nav-links" aria-label="Main navigation"><a href="index.html">Overview</a><a href="pricing.html">Pricing</a><a aria-current="page" href="docs.html">Docs</a><a href="contact.html">Support</a></nav><button class="theme-toggle" type="button" aria-label="Switch day or night theme" aria-pressed="false">☼ <span>Day</span></button></div></header>
+  <main id="main">
+    <section class="hero"><div class="wrap"><span class="pill">Documentation</span><h1>Answers for setup, sync and <span class="gradient">everything between.</span></h1><p class="lede">We are reorganising the full documentation library. These routes will take you to the right starting point in the meantime.</p></div></section>
+    <section class="section"><div class="wrap docs-list">
+      <a class="doc" href="contact.html"><span>01</span><div><strong>Getting started</strong><div class="muted">Installation, account connection and first listings</div></div><span>→</span></a>
+      <a class="doc" href="contact.html"><span>02</span><div><strong>WP-Lister for eBay</strong><div class="muted">Profiles, templates, categories and order import</div></div><span>→</span></a>
+      <a class="doc" href="contact.html"><span>03</span><div><strong>WP-Lister for Amazon</strong><div class="muted">Catalogue matching, feeds and inventory sync</div></div><span>→</span></a>
+      <a class="doc" href="https://wplab.com/about.html"><span>04</span><div><strong>Developer resources</strong><div class="muted">Hooks, filters and adapting the open stack</div></div><span>→</span></a>
+      <a class="doc" href="contact.html"><span>05</span><div><strong>Troubleshooting & support</strong><div class="muted">Diagnostics, account help and human support</div></div><span>→</span></a>
+    </div></section>
+  </main>
+  <footer class="site-footer"><div class="wrap footer-grid"><div><a class="brand" href="index.html"><span class="brand-mark"></span> WP-Lister</a><p>Marketplace listing tools by WP Lab.</p></div><div class="footer-links"><a href="pricing.html">Pricing</a><a href="contact.html">Support</a><a href="https://wplab.com">WP Lab</a></div></div></footer>
+  <script>const b=document.querySelector('.theme-toggle'),s=b.querySelector('span');function sync(){const l=document.documentElement.classList.contains('light');b.setAttribute('aria-pressed',l);s.textContent=l?'Night':'Day';b.firstChild.textContent=l?'☾ ':'☼ '}sync();b.addEventListener('click',()=>{document.documentElement.classList.toggle('light');try{localStorage.setItem('wplister-theme',document.documentElement.classList.contains('light')?'light':'dark')}catch(e){}sync()});</script>
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>WP Lab — Open tools for independent commerce</title>
+  <meta name="description" content="WP Lab builds open, adaptable marketplace tools for WooCommerce. Meet WP-Lister, TriLister and MerchantPulse.">
+  <meta property="og:title" content="WP Lab — Open tools for independent commerce">
+  <meta property="og:description" content="Marketplace automation with twelve years of history and an agent-first future.">
+  <meta property="og:type" content="website">
+  <link rel="canonical" href="https://wplab.com/">
+  <style>html{background:#11100f;color-scheme:dark light}html.light{background:#f6f0e6}</style>
+  <link rel="stylesheet" href="style.css">
+  <script>try{if(localStorage.getItem('wplab-theme')==='light')document.documentElement.classList.add('light')}catch(e){}</script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header"><div class="wrap nav">
+    <a class="brand" href="index.html" aria-label="WP Lab home"><span class="brand-mark">WP</span> WP Lab</a>
+    <nav class="nav-links" aria-label="Main navigation"><a aria-current="page" href="index.html">Home</a><a href="about.html">About</a><a href="products.html">Products</a><a href="contact.html">Contact</a></nav>
+    <button class="theme-toggle" type="button" aria-label="Switch day or night theme" aria-pressed="false">☼ <span>Day</span></button>
+  </div></header>
+  <main id="main">
+    <section class="hero"><div class="wrap">
+      <p class="eyebrow">Independent commerce, since 2012</p>
+      <h1>We’re back. It’s getting <em>better.</em></h1>
+      <div class="hero-bottom"><div>
+        <p class="lede">WP Lab makes open marketplace tools for merchants who would rather own their stack than rent one. Proven WordPress foundations, now with AI built in.</p>
+        <div class="actions"><a class="button" href="products.html">Explore the product family</a><a class="button secondary" href="about.html">Why WordPress?</a></div>
+      </div><p class="lede">Automation and human judgement, interwoven. That’s the Web Pulse.</p></div>
+    </div></section>
+    <aside class="signal"><div class="wrap"><span><strong>12+ years</strong> building for WooCommerce</span><span><strong>3 channels</strong> connected by one AI layer</span><span><strong>Your code.</strong> Your data. Your rules.</span></div></aside>
+    <section class="section"><div class="wrap">
+      <div class="section-head"><div><p class="eyebrow">The product family</p><h2>Tools that meet your shop where it is.</h2></div><p>From established marketplace listing to agent-ready infrastructure, each product solves a distinct part of independent commerce.</p></div>
+      <div class="grid-3">
+        <article class="card" data-number="01"><h3>WP-Lister</h3><p>List and sync your WooCommerce catalogue on eBay and Amazon. Mature, dependable and newly AI-assisted.</p><a class="card-link" href="https://wplister.com">Visit WP-Lister →</a></article>
+        <article class="card" data-number="02"><h3>TriLister</h3><p>One AI token and credit layer across eBay, Amazon and Etsy—with serious tools for debugging, repair and rollback.</p><a class="card-link" href="https://trilister.com">Meet TriLister →</a></article>
+        <article class="card" data-number="03"><h3>MerchantPulse</h3><p>A separate cloud product for understanding what is happening across your commerce operation. Not a WP-Lister plugin.</p><a class="card-link" href="contact.html">Get updates →</a></article>
+      </div>
+    </div></section>
+    <section class="section"><div class="wrap statement">
+      <div><p class="eyebrow">Open is an advantage</p><h2>WordPress isn’t dead. It’s hackable.</h2><p>Hosted platforms give you settings. WordPress gives you the code. Hooks, filters and full data access mean developers—and increasingly AI agents—can shape the system around your business.</p></div>
+      <div class="actions"><a class="button" href="about.html">Read our point of view</a></div>
+    </div></section>
+  </main>
+  <footer class="site-footer"><div class="wrap footer-grid"><div><a class="brand" href="index.html"><span class="brand-mark">WP</span> WP Lab</a><p>Open tools for independent commerce.</p></div><div class="footer-links"><a href="products.html">Products</a><a href="contact.html">Support</a><a href="llms.txt">For AI agents</a></div></div></footer>
+  <script>const b=document.querySelector('.theme-toggle'),s=b.querySelector('span');function sync(){const l=document.documentElement.classList.contains('light');b.setAttribute('aria-pressed',l);s.textContent=l?'Night':'Day';b.firstChild.textContent=l?'☾ ':'☼ '}sync();b.addEventListener('click',()=>{document.documentElement.classList.toggle('light');try{localStorage.setItem('wplab-theme',document.documentElement.classList.contains('light')?'light':'dark')}catch(e){}sync()});</script>
+</body>
+</html>
