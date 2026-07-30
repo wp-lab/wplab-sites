@@ -1,5 +1,3 @@
-@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Manrope:wght@400;500;600;700&display=swap');
-
 :root {
   --bg: #0f0c16;
   --surface: #171121;
@@ -18,19 +16,13 @@ html.light {
   --text: #21182b;
   --muted: #6f637b;
   --line: rgba(87, 43, 145, .2);
-  --accent: #6d35b6;
-  --accent-2: #4c1f88;
+  --accent: #55218f;
+  --accent-2: #3c116d;
   --ink: #fff;
 }
-* { box-sizing: border-box; }
-html { scroll-behavior: smooth; }
 body { margin: 0; color: var(--text); background: var(--bg); font: 400 1rem/1.7 "Manrope", sans-serif; transition: .25s; }
 body::before { content: ""; position: fixed; inset: 0; z-index: -1; opacity: .45; background-image: linear-gradient(var(--line) 1px, transparent 1px), linear-gradient(90deg, var(--line) 1px, transparent 1px); background-size: 64px 64px; mask-image: linear-gradient(to bottom, #000, transparent 70%); }
-a { color: inherit; text-decoration: none; }
-button { font: inherit; }
 .wrap { width: min(1120px, calc(100% - 2rem)); margin-inline: auto; }
-.skip-link { position: fixed; top: -5rem; left: 1rem; z-index: 99; background: var(--accent); color: var(--ink); padding: .7rem 1rem; }
-.skip-link:focus { top: 1rem; }
 .site-header { padding: 1rem 0; }
 .nav { display: flex; justify-content: space-between; align-items: center; gap: 1rem; }
 .brand { display: inline-flex; align-items: center; gap: .7rem; font-weight: 700; letter-spacing: -.04em; }
@@ -44,9 +36,9 @@ button { font: inherit; }
 .pill { display: inline-flex; align-items: center; gap: .5rem; padding: .35rem .7rem; color: var(--accent-2); background: var(--surface); border: 1px solid var(--line); border-radius: 999px; font-size: .75rem; font-weight: 700; text-transform: uppercase; letter-spacing: .1em; }
 .pill::before { content: ""; width: .45rem; height: .45rem; border-radius: 50%; background: var(--accent); box-shadow: 0 0 0 .25rem rgba(174, 124, 255, .12); }
 h1, h2, h3 { font-family: "Fraunces", serif; line-height: 1.06; letter-spacing: -.035em; margin: 0; }
-h1 { margin-top: 1.4rem; max-width: 850px; font-size: clamp(3rem, 10vw, 6.6rem); }
-h2 { font-size: clamp(2.2rem, 6vw, 4rem); }
-h3 { font-size: 1.5rem; }
+h1 { margin-top: 1.4rem; max-width: 850px; }
+
+
 .gradient { color: var(--accent); }
 .hero-grid { display: grid; gap: 2rem; }
 .lede { max-width: 620px; color: var(--muted); font-size: clamp(1.05rem, 2vw, 1.25rem); }
@@ -81,7 +73,7 @@ html.light .console { background: rgba(253, 250, 255, .9); }
 .price small { font: 400 .85rem "Manrope", sans-serif; color: var(--muted); }
 .list { list-style: none; padding: 0; margin: 1.5rem 0; color: var(--muted); }
 .list li { padding: .65rem 0; border-top: 1px solid var(--line); }
-.list li::before { content: "✓"; color: var(--accent); margin-right: .6rem; }
+.list li::before { content: ""; color: var(--accent); margin-right: .6rem; }
 .docs-list { display: grid; gap: .75rem; }
 .doc { display: grid; grid-template-columns: auto 1fr auto; gap: 1rem; align-items: center; padding: 1.2rem; border: 1px solid var(--line); border-radius: .8rem; background: var(--surface); }
 .doc span:first-child { color: var(--accent); font: 500 1.2rem "Fraunces", serif; }
@@ -101,3 +93,5 @@ html.light .console { background: rgba(253, 250, 255, .9); }
   .section-head { grid-template-columns: 1.2fr .8fr; align-items: end; }
   .footer-grid { grid-template-columns: 1fr auto; align-items: end; }
 }
+
+@media (min-width: 760px) { .menu-toggle { display: none; } }
