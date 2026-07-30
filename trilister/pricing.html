@@ -7,35 +7,52 @@
 <title>Pricing — TriLister</title>
 <meta name="description" content="TriLister pricing: a free tier where order sync is free and limited by volume, and a Pro tier for high-volume sellers. Join the Etsy waitlist here.">
 <link rel="canonical" href="https://trilister.com/pricing.html">
+<meta name="theme-color" content="#100e17">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="favicon.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Pricing — TriLister">
+<meta property="og:description" content="A free tier where order sync is free and limited by volume, and a Pro tier for high-volume sellers. Join the Etsy waitlist here.">
+<meta property="og:url" content="https://trilister.com/pricing.html">
+<meta property="og:image" content="https://trilister.com/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Pricing — TriLister">
+<meta name="twitter:description" content="A free tier where order sync is free and limited by volume, and a Pro tier for high-volume sellers. Join the Etsy waitlist here.">
+<meta name="twitter:image" content="https://trilister.com/og-image.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
+<a class="skip-link" href="#main">Skip to content</a>
 <header class="site-header">
   <nav class="nav">
     <a href="index.html" class="brand">Tri<span class="dot">·</span>Lister</a>
-    <button class="nav-toggle" aria-label="Toggle navigation">☰</button>
+    <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"></path></svg>
+    </button>
     <ul class="nav-links">
       <li><a href="index.html">Home</a></li>
       <li><a href="pricing.html" aria-current="page">Pricing</a></li>
       <li><a href="docs.html">Docs</a></li>
     </ul>
     <div class="nav-right">
-      <button class="theme-toggle" aria-label="Toggle dark mode">
-        <span class="icon-sun">☀️</span><span class="icon-moon">🌙</span>
+      <button class="theme-toggle" aria-label="Toggle color theme">
+        <span class="theme-toggle-option theme-toggle-dark"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79Z"></path></svg><span>Night</span></span>
+        <span class="theme-toggle-option theme-toggle-light"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path></svg><span>Day</span></span>
       </button>
     </div>
   </nav>
 </header>
 
-<main>
+<main id="main">
   <section class="hero">
-    <div class="container text-center" style="max-width:680px;">
+    <div class="container text-center u-max-680">
       <p class="eyebrow">Pricing</p>
       <h1>You only pay when your shop earns.</h1>
-      <p class="lede" style="margin:0 auto;">Order sync is free, limited by volume. Upgrade to Pro when you're running high volume across channels.</p>
+      <p class="lede lede-center">Order sync is free, limited by volume. Upgrade to Pro when you're running high volume across channels.</p>
     </div>
   </section>
 
@@ -43,7 +60,7 @@
     <div class="container pricing-grid">
       <div class="price-card">
         <span class="tag">Free</span>
-        <h3>Free tier</h3>
+        <h2 class="h-card">Free tier</h2>
         <p class="price-amount">$0<span>/month</span></p>
         <p>Order sync is included at no cost — usage is limited by volume, not locked behind a paywall.</p>
         <ul>
@@ -52,11 +69,11 @@
           <li>Limited monthly order volume</li>
           <li>Core toolkit: debugger, health check</li>
         </ul>
-        <a href="#" class="btn btn-ghost" style="width:100%; justify-content:center;">Start free</a>
+        <a href="#" class="btn btn-ghost btn-block">Start free</a>
       </div>
       <div class="price-card featured">
         <span class="tag">Pro</span>
-        <h3>Pro tier</h3>
+        <h2 class="h-card">Pro tier</h2>
         <p class="price-amount">Custom<span> / based on volume</span></p>
         <p>For merchants running high order volume across multiple channels.</p>
         <ul>
@@ -65,17 +82,17 @@
           <li>Full toolkit: debugger, health check, DB repair, rollback</li>
           <li>Priority Etsy access on launch</li>
         </ul>
-        <a href="#" class="btn btn-primary" style="width:100%; justify-content:center;">Talk to us</a>
+        <a href="#" class="btn btn-primary btn-block">Talk to us</a>
       </div>
     </div>
   </section>
 
   <section class="section-alt">
-    <div class="container text-center" style="max-width:700px;">
+    <div class="container text-center u-max-700">
       <h2>Etsy is coming.</h2>
       <p>Etsy support is in active development. Join the waitlist and we'll notify Pro and free-tier customers alike as soon as it's ready.</p>
-      <form onsubmit="return false;" style="display:flex; gap:10px; justify-content:center; flex-wrap:wrap; max-width:440px; margin:24px auto 0;">
-        <input type="email" placeholder="you@yourstore.com" style="flex:1; min-width:220px; padding:13px 16px; border-radius:12px; border:1px solid var(--border); background:var(--bg-elev); color:var(--text);">
+      <form class="mini-form" onsubmit="return false;">
+        <input type="email" placeholder="you@yourstore.com" aria-label="Email address">
         <button class="btn btn-primary" type="submit">Join waitlist</button>
       </form>
     </div>
@@ -87,10 +104,10 @@
     <div class="footer-grid">
       <div>
         <a href="index.html" class="brand">Tri<span class="dot">·</span>Lister</a>
-        <p class="small mt-lg">The AI credit layer for WP-Lister, from <a href="https://wplab.com">WP Lab</a>.</p>
+        <p class="small u-mt-24">The AI credit layer for WP-Lister, from <a href="https://wplab.com">WP Lab</a>.</p>
       </div>
       <div>
-        <h4>Product</h4>
+        <h3>Product</h3>
         <ul>
           <li><a href="index.html">Home</a></li>
           <li><a href="pricing.html">Pricing</a></li>
@@ -98,11 +115,17 @@
         </ul>
       </div>
       <div>
-        <h4>More from WP Lab</h4>
+        <h3>More from WP Lab</h3>
         <ul>
           <li><a href="https://wplister.com">WP-Lister</a></li>
           <li><a href="https://trylister.com">Free trial</a></li>
           <li><a href="https://wplab.com">wplab.com</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>For agents</h3>
+        <ul>
+          <li><a href="https://wplab.com/llms.txt">wplab.com/llms.txt</a></li>
         </ul>
       </div>
     </div>
@@ -127,7 +150,10 @@
   var navToggle = document.querySelector('.nav-toggle');
   var navLinks = document.querySelector('.nav-links');
   if(navToggle && navLinks){
-    navToggle.addEventListener('click', function(){ navLinks.classList.toggle('open'); });
+    navToggle.addEventListener('click', function(){
+      var open = navLinks.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
   }
 })();
 </script>

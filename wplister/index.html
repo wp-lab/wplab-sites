@@ -7,16 +7,32 @@
 <title>WP-Lister — Sync WooCommerce to eBay & Amazon</title>
 <meta name="description" content="WP-Lister syncs your WooCommerce catalogue, inventory and orders with eBay and Amazon — on your own store, your own server, your own code.">
 <link rel="canonical" href="https://wplister.com/">
+<meta name="theme-color" content="#120f0c">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="favicon.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="WP-Lister — Sync WooCommerce to eBay & Amazon">
+<meta property="og:description" content="WP-Lister syncs your WooCommerce catalogue, inventory and orders with eBay and Amazon — on your own store, your own server, your own code.">
+<meta property="og:url" content="https://wplister.com/">
+<meta property="og:image" content="https://wplister.com/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="WP-Lister — Sync WooCommerce to eBay & Amazon">
+<meta name="twitter:description" content="WP-Lister syncs your WooCommerce catalogue, inventory and orders with eBay and Amazon — on your own store, your own server, your own code.">
+<meta name="twitter:image" content="https://wplister.com/og-image.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
+<a class="skip-link" href="#main">Skip to content</a>
 <header class="site-header">
   <nav class="nav">
     <a href="index.html" class="brand">WP<span class="dot">-</span>Lister</a>
-    <button class="nav-toggle" aria-label="Toggle navigation">☰</button>
+    <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"></path></svg>
+    </button>
     <ul class="nav-links">
       <li><a href="index.html" aria-current="page">Overview</a></li>
       <li><a href="pricing.html">Pricing</a></li>
@@ -24,15 +40,16 @@
       <li><a href="contact.html">Contact</a></li>
     </ul>
     <div class="nav-right">
-      <button class="theme-toggle" aria-label="Toggle dark mode">
-        <span class="icon-sun">☀️</span><span class="icon-moon">🌙</span>
+      <button class="theme-toggle" aria-label="Toggle color theme">
+        <span class="theme-toggle-option theme-toggle-dark"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79Z"></path></svg><span>Night</span></span>
+        <span class="theme-toggle-option theme-toggle-light"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path></svg><span>Day</span></span>
       </button>
-      <a href="contact.html" class="btn btn-ghost" style="padding:9px 18px;">Customer portal</a>
+      <a href="contact.html" class="btn btn-ghost btn-compact">Customer portal</a>
     </div>
   </nav>
 </header>
 
-<main>
+<main id="main">
   <section class="hero">
     <div class="container">
       <p class="eyebrow">WooCommerce → eBay & Amazon</p>
@@ -106,10 +123,10 @@
     <div class="footer-grid">
       <div>
         <a href="index.html" class="brand">WP<span class="dot">-</span>Lister</a>
-        <p class="small mt-lg">Marketplace sync for WooCommerce, from <a href="https://wplab.com">WP Lab</a>.</p>
+        <p class="small u-mt-24">Marketplace sync for WooCommerce, from <a href="https://wplab.com">WP Lab</a>.</p>
       </div>
       <div>
-        <h4>Product</h4>
+        <h3>Product</h3>
         <ul>
           <li><a href="index.html">Overview</a></li>
           <li><a href="pricing.html">Pricing</a></li>
@@ -117,11 +134,17 @@
         </ul>
       </div>
       <div>
-        <h4>More from WP Lab</h4>
+        <h3>More from WP Lab</h3>
         <ul>
           <li><a href="https://trilister.com">TriLister</a></li>
           <li><a href="https://trylister.com">Free trial</a></li>
           <li><a href="https://wplab.com">wplab.com</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>For agents</h3>
+        <ul>
+          <li><a href="https://wplab.com/llms.txt">wplab.com/llms.txt</a></li>
         </ul>
       </div>
     </div>
@@ -146,7 +169,10 @@
   var navToggle = document.querySelector('.nav-toggle');
   var navLinks = document.querySelector('.nav-links');
   if(navToggle && navLinks){
-    navToggle.addEventListener('click', function(){ navLinks.classList.toggle('open'); });
+    navToggle.addEventListener('click', function(){
+      var open = navLinks.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
   }
 })();
 </script>
