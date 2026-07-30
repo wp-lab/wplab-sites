@@ -9,6 +9,18 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="canonical" href="https://trylister.com/">
+  <meta property="og:title" content="TryLister — Try AI-powered WP-Lister free">
+  <meta property="og:description" content="Try the new AI-powered WP-Lister free. Built-in AI, eBay and Amazon now, Etsy on the way. Beta and newsletter funnel from WP Lab.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://trylister.com/">
+  <meta property="og:image" content="https://trylister.com/og.png">
+  <meta property="og:site_name" content="trylister">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="TryLister — Try AI-powered WP-Lister free">
+  <meta name="twitter:description" content="Try the new AI-powered WP-Lister free. Built-in AI, eBay and Amazon now, Etsy on the way. Beta and newsletter funnel from WP Lab.">
+  <meta name="twitter:image" content="https://trylister.com/og.png">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230b0b0f'/%3E%3Ctext x='16' y='21' text-anchor='middle' font-size='12' font-family='system-ui' fill='%23d4a853' font-weight='700'%3EWP%3C/text%3E%3C/svg%3E">
   <link rel="stylesheet" href="style.css">
   <script>
     (function () {
@@ -20,6 +32,7 @@
   </script>
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
     <div class="container nav">
       <a class="brand" href="index.html">
@@ -28,15 +41,16 @@
       </a>
       <div class="nav-actions">
         <button class="theme-toggle" type="button" data-theme-toggle aria-label="Toggle day and night mode">
-          <span class="icon-moon" aria-hidden="true">☾</span>
-          <span class="icon-sun" aria-hidden="true">☀</span>
+          <svg class="icon icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 14.5A8.5 8.5 0 0 1 9.5 3 7 7 0 1 0 21 14.5z"/></svg>
+          <svg class="icon icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+          <span class="theme-label">Theme</span>
         </button>
-        <a class="btn btn-primary" href="#try">Start free trial</a>
+        <a class="btn btn-primary header-cta" href="#try">Start free trial</a>
       </div>
     </div>
   </header>
 
-  <main>
+  <main id="main">
     <section class="hero">
       <div class="container">
         <div class="eyebrow">Beta · Newsletter funnel · Free to try</div>
@@ -52,7 +66,7 @@
 
     <section class="section">
       <div class="container">
-        <h2 class="section-title">What is new</h2>
+        <h2 class="section-title center-title">What is new</h2>
         <p class="section-intro">The relaunch is not a new logo on an old workflow. It is AI in the product, a connective layer across channels, and a simpler path to try it.</p>
         <div class="grid-3">
           <article class="card">
@@ -76,28 +90,28 @@
 
     <section class="section">
       <div class="container">
-        <h2 class="section-title">Highlights in plain language</h2>
+        <h2 class="section-title center-title">Highlights in plain language</h2>
         <p class="section-intro">Everything below is meant for newsletter subscribers and beta recruits who want signal, not a feature matrix novel.</p>
-        <ul class="feature-list">
+        <ul class="feature-rows">
           <li>
             <span class="bullet">1</span>
             <div>
               <strong>WooCommerce remains the source of truth</strong>
-              <span>You are not migrating off WordPress to rent a closed storefront. You are extending a stack you already own.</span>
+              <span class="row-copy">You are not migrating off WordPress to rent a closed storefront. You are extending a stack you already own.</span>
             </div>
           </li>
           <li>
             <span class="bullet">2</span>
             <div>
               <strong>Marketplace reach without giving up hooks</strong>
-              <span>Developers — and AI agents — can still extend behaviour with the same open patterns WP Lab has always preferred.</span>
+              <span class="row-copy">Developers — and AI agents — can still extend behaviour with the same open patterns WP Lab has always preferred.</span>
             </div>
           </li>
           <li>
             <span class="bullet">3</span>
             <div>
               <strong>Pro tools when you outgrow “just trying”</strong>
-              <span>Debugger, database health, repair, and rollback live in TriLister when you need operator-grade recovery paths.</span>
+              <span class="row-copy">Debugger, database health, repair, and rollback live in TriLister when you need operator-grade recovery paths.</span>
             </div>
           </li>
         </ul>

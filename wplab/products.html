@@ -9,6 +9,33 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="canonical" href="https://wplab.com/products.html">
+  <meta property="og:title" content="Products — WP-Lister, TriLister, MerchantPulse">
+  <meta property="og:description" content="Overview of the WP Lab product family: WP-Lister for eBay and Amazon, TriLister for AI and power tools, and MerchantPulse cloud.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://wplab.com/products.html">
+  <meta property="og:image" content="https://wplab.com/og.png">
+  <meta property="og:site_name" content="WP Lab">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Products — WP-Lister, TriLister, MerchantPulse">
+  <meta name="twitter:description" content="Overview of the WP Lab product family: WP-Lister for eBay and Amazon, TriLister for AI and power tools, and MerchantPulse cloud.">
+  <meta name="twitter:image" content="https://wplab.com/og.png">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230b0b0f'/%3E%3Ctext x='16' y='21' text-anchor='middle' font-size='12' font-family='system-ui' fill='%23d4a853' font-weight='700'%3EWP%3C/text%3E%3C/svg%3E">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "WP Lab",
+    "url": "https://wplab.com",
+    "description": "Open marketplace tools for WooCommerce since 2012. WP-Lister, TriLister, and an agent-first platform.",
+    "foundingDate": "2012",
+    "sameAs": [
+      "https://wplister.com",
+      "https://trilister.com",
+      "https://trylister.com"
+    ]
+  }
+  </script>
   <link rel="stylesheet" href="style.css">
   <script>
     (function () {
@@ -20,6 +47,7 @@
   </script>
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
     <div class="container nav">
       <a class="brand" href="index.html">
@@ -36,11 +64,14 @@
       </nav>
       <div class="nav-actions">
         <button class="theme-toggle" type="button" data-theme-toggle aria-label="Toggle day and night mode">
-          <span class="icon-moon" aria-hidden="true">☾</span>
-          <span class="icon-sun" aria-hidden="true">☀</span>
+          <svg class="icon icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 14.5A8.5 8.5 0 0 1 9.5 3 7 7 0 1 0 21 14.5z"/></svg>
+          <svg class="icon icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+          <span class="theme-label">Theme</span>
         </button>
-        <a class="btn btn-primary" href="https://trilister.com">TriLister</a>
-        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="mobile-nav">☰</button>
+        <a class="btn btn-primary header-cta" href="https://trilister.com">TriLister</a>
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="mobile-nav" aria-label="Open menu">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
       </div>
     </div>
     <div class="container mobile-nav" id="mobile-nav" hidden>
@@ -51,7 +82,7 @@
     </div>
   </header>
 
-  <main>
+  <main id="main">
     <section class="page-hero">
       <div class="container">
         <div class="eyebrow">Product family</div>
@@ -64,7 +95,7 @@
       <div class="container stack">
         <article class="card product-card">
           <span class="tag">Flagship plugins</span>
-          <h3>WP-Lister for eBay &amp; Amazon</h3>
+          <h2 class="card-title">WP-Lister for eBay &amp; Amazon</h2>
           <p>List WooCommerce products on major marketplaces and keep catalogues in sync. Built for operators who need dependable workflows, inventory alignment, and the freedom to customise templates and business rules in WordPress.</p>
           <ul class="feature-list">
             <li>eBay and Amazon channels with a long production track record</li>
@@ -80,7 +111,7 @@
 
         <article class="card product-card">
           <span class="tag">New launch</span>
-          <h3>TriLister</h3>
+          <h2 class="card-title">TriLister</h2>
           <p>TriLister is the central AI token and credit management layer for all WP-Lister plugins, plus a power-user toolkit: debugger, database health check, DB repair, and rollback. It is the connective tissue that lets eBay, Amazon, and Etsy share one AI setup.</p>
           <ul class="feature-list">
             <li>eBay and Amazon available now; Etsy waitlist open while in development</li>
@@ -96,7 +127,7 @@
 
         <article class="card product-card">
           <span class="tag">Separate cloud product</span>
-          <h3>MerchantPulse</h3>
+          <h2 class="card-title">MerchantPulse</h2>
           <p>MerchantPulse is part of the WP Lab family but clearly distinct from WP-Lister. It is a cloud product for merchants who want hosted intelligence alongside their self-hosted store — not a replacement for the plugins, and not required to run listing sync.</p>
           <ul class="feature-list">
             <li>Positioned separately from on-site WP-Lister plugins</li>
